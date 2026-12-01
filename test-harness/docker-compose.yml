@@ -483,9 +483,11 @@ services:
       MONGO_URI: mongodb://mongo:27017/?replicaSet=rs0&directConnection=true
       MONGO_DATABASE: forms-identity-api
       NOTIFY_API_KEY: ${NOTIFY_API_KEY}
-      NOTIFY_OTP_TEMPLATE_ID: '59cd00ac-835b-4f83-a2da-b410aa2e326c'
       NOTIFY_REPLY_TO_ID: '63618327-0b4e-4b42-9763-c5b95c4257d7'
-      NOTIFY_OTP_SMS_TEMPLATE_ID: 'efd635d3-9ef5-4369-9c82-6aae5aed55bf'
+      NOTIFY_OTP_ENGLISH_TEMPLATE_ID: efbd6372-8969-460a-9a07-230806f59e42
+      NOTIFY_OTP_WELSH_TEMPLATE_ID: b003d7bf-560e-46a9-8ceb-64bdaabf28a7
+      NOTIFY_OTP_SMS_ENGLISH_TEMPLATE_ID: ea5c1848-ecf3-4a08-9061-f53397b7a3f1
+      NOTIFY_OTP_SMS_WELSH_TEMPLATE_ID: 236d6ef4-867f-4305-b84b-b001c7c0b26e
       OTP_TTL_SECONDS: 900
       OTP_MAX_ATTEMPTS: 5
       # Shared with forms-smoke-test and forms-perf-test for a local run, so

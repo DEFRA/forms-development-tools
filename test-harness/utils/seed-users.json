@@ -62,5 +62,62 @@
     ],
     "email": "form-publisher@internal.test",
     "displayName": "Test account (Form publisher)"
+  },
+  {
+    "userId": "635d8f42-87b6-4a07-9cfc-f3b30074c063",
+    "roles": ["admin"],
+    "scopes": [
+      "form-delete",
+      "form-edit",
+      "form-read",
+      "form-publish",
+      "user-create",
+      "user-delete",
+      "user-edit",
+      "forms-feedback",
+      "forms-report",
+      "forms-feedback-all-forms",
+      "submission-read"
+    ],
+    "email": "acceptance-1@internal.test",
+    "displayName": "Test account (Acceptance 1)"
+  },
+  {
+    "userId": "3fdca8bf-cc99-41e2-8d6d-78f4d6ada735",
+    "roles": ["admin"],
+    "scopes": [
+      "form-delete",
+      "form-edit",
+      "form-read",
+      "form-publish",
+      "user-create",
+      "user-delete",
+      "user-edit",
+      "forms-feedback",
+      "forms-report",
+      "forms-feedback-all-forms",
+      "submission-read"
+    ],
+    "email": "acceptance-2@internal.test",
+    "displayName": "Test account (Acceptance 2)"
+  },
+  {
+    "userId": "d0b92d01-7e56-4fbb-9f9a-6388d596bb13",
+    "roles": ["admin"],
+    "scopes": [
+      "form-delete",
+      "form-edit",
+      "form-read",
+      "form-publish",
+      "user-create",
+      "user-delete",
+      "user-edit",
+      "forms-feedback",
+      "forms-report",
+      "forms-feedback-all-forms",
+      "submission-read"
+    ],
+    "email": "acceptance-3@internal.test",
+    "displayName": "Test account (Acceptance 3)"
   }
 ]

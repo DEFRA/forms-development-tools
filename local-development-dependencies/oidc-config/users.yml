@@ -62,3 +62,57 @@
       Value: "true"
     - Type: "preferred_username"
       Value: "forms-publisher@internal.test"
+# Acceptance test worker 1: forms-acceptance-tests signs each parallel worker
+# in as its own user, so their designer sessions don't share state
+- SubjectId: "635d8f42-87b6-4a07-9cfc-f3b30074c063"
+  Username: "acceptance-1"
+  Password: "password"
+  Claims:
+    - Type: "oid"
+      Value: "635d8f42-87b6-4a07-9cfc-f3b30074c063"
+    - Type: "groups"
+      Value: '["5b8a0214-74d3-4bf0-b665-102511c967b2"]'
+    - Type: "email"
+      Value: "acceptance-1@internal.test"
+    - Type: "name"
+      Value: "Acceptance 1"
+    - Type: "email_verified"
+      Value: "true"
+    - Type: "preferred_username"
+      Value: "acceptance-1@internal.test"
+# Acceptance test worker 2: forms-acceptance-tests signs each parallel worker
+# in as its own user, so their designer sessions don't share state
+- SubjectId: "3fdca8bf-cc99-41e2-8d6d-78f4d6ada735"
+  Username: "acceptance-2"
+  Password: "password"
+  Claims:
+    - Type: "oid"
+      Value: "3fdca8bf-cc99-41e2-8d6d-78f4d6ada735"
+    - Type: "groups"
+      Value: '["5b8a0214-74d3-4bf0-b665-102511c967b2"]'
+    - Type: "email"
+      Value: "acceptance-2@internal.test"
+    - Type: "name"
+      Value: "Acceptance 2"
+    - Type: "email_verified"
+      Value: "true"
+    - Type: "preferred_username"
+      Value: "acceptance-2@internal.test"
+# Acceptance test worker 3: forms-acceptance-tests signs each parallel worker
+# in as its own user, so their designer sessions don't share state
+- SubjectId: "d0b92d01-7e56-4fbb-9f9a-6388d596bb13"
+  Username: "acceptance-3"
+  Password: "password"
+  Claims:
+    - Type: "oid"
+      Value: "d0b92d01-7e56-4fbb-9f9a-6388d596bb13"
+    - Type: "groups"
+      Value: '["5b8a0214-74d3-4bf0-b665-102511c967b2"]'
+    - Type: "email"
+      Value: "acceptance-3@internal.test"
+    - Type: "name"
+      Value: "Acceptance 3"
+    - Type: "email_verified"
+      Value: "true"
+    - Type: "preferred_username"
+      Value: "acceptance-3@internal.test"

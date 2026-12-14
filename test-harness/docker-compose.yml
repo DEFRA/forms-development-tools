@@ -489,6 +489,10 @@ services:
       NOTIFY_OTP_WELSH_TEMPLATE_ID: b003d7bf-560e-46a9-8ceb-64bdaabf28a7
       NOTIFY_OTP_SMS_ENGLISH_TEMPLATE_ID: ea5c1848-ecf3-4a08-9061-f53397b7a3f1
       NOTIFY_OTP_SMS_WELSH_TEMPLATE_ID: 236d6ef4-867f-4305-b84b-b001c7c0b26e
+      # Sent to the new and previous addresses when the email address on an
+      # account changes, in every language. It uses the "Generic email" template
+      # (((subject)) and ((content)) only); the API supplies the text.
+      NOTIFY_EMAIL_CHANGED_TEMPLATE_ID: 2b3a0c43-57c6-40c4-ac92-c092c3b6e340
       OTP_TTL_SECONDS: 900
       OTP_MAX_ATTEMPTS: 5
       # Shared with forms-smoke-test and forms-perf-test for a local run, so

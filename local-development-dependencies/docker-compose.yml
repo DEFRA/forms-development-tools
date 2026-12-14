@@ -80,6 +80,7 @@ services:
       - DEFAULT_HOST=~^uploader\..*\.sslip\.io
     volumes:
       - /var/run/docker.sock:/tmp/docker.sock:ro
+      - ./proxy/upload-size.conf:/etc/nginx/conf.d/upload-size.conf:ro
     networks:
       - cdpuploader
 

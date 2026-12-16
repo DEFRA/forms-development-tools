@@ -119,5 +119,43 @@
     ],
     "email": "acceptance-3@internal.test",
     "displayName": "Test account (Acceptance 3)"
+  },
+  {
+    "userId": "02cef0d7-aa01-4f81-abac-3d48a547d1f9",
+    "roles": ["admin"],
+    "scopes": [
+      "form-delete",
+      "form-edit",
+      "form-read",
+      "form-publish",
+      "user-create",
+      "user-delete",
+      "user-edit",
+      "forms-feedback",
+      "forms-report",
+      "forms-feedback-all-forms",
+      "submission-read"
+    ],
+    "email": "acceptance-4@internal.test",
+    "displayName": "Test account (Acceptance 4)"
+  },
+  {
+    "userId": "23822607-ee32-4404-830b-da630532d327",
+    "roles": ["admin"],
+    "scopes": [
+      "form-delete",
+      "form-edit",
+      "form-read",
+      "form-publish",
+      "user-create",
+      "user-delete",
+      "user-edit",
+      "forms-feedback",
+      "forms-report",
+      "forms-feedback-all-forms",
+      "submission-read"
+    ],
+    "email": "acceptance-5@internal.test",
+    "displayName": "Test account (Acceptance 5)"
   }
 ]
